@@ -1,7 +1,7 @@
 {
-  "name": "frontend",
+  "name": "tltsu-frontend",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,16 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^1.22.0",
     "jsqr": "^1.4.0",
-    "qrcode.vue": "^3.11.1",
-    "vue": "^3.5.46"
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
   },
   "devDependencies": {
-    "@vitejs/devtools": "^0.8.3",
-    "@vitejs/devtools-rolldown": "^0.8.3",
-    "@vitejs/devtools-vite": "^0.8.3",
-    "@vitejs/plugin-vue": "^6.0.11",
-    "vite": "^8.4.0"
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.11"
   }
 }

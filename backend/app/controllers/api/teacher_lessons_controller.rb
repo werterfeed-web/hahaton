@@ -9,6 +9,26 @@ module Api
           starts_at: l.starts_at.iso8601, ends_at: l.ends_at.iso8601 }
       }
     end
+    accepted_marks = AttendanceMark
+    .where(lesson: lesson, result: "accepted")
+    .order(:created_at)
+    .group_by(&:student_id)
+
+  students = lesson.group.students.order(:full_name)
+
+  render json: students.map { |student|
+    marks = accepted_marks[student.id] || []
+    last_mark = marks.last
+
+    {
+      id: student.id,
+      name: student.full_name,
+      present: marks.any?,
+      by: last_mark&.channel == "teacher" ? "Вручную" : (last_mark ? "QR" : ""),
+      time: last_mark&.created_at&.strftime("%H:%M") || ""
+    }
+  }
+end
 
     def qr
       lesson = current_user.lessons.find_by(id: params[:id])

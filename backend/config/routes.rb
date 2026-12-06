@@ -3,6 +3,8 @@ Rails.application.routes.draw do
   namespace :api do
     get  "teacher/lessons",         to: "teacher_lessons#index"
     get  "teacher/lessons/:id/qr",  to: "teacher_lessons#qr"
+    get "teacher/lessons/:lesson_id/marks",
+    to: "teacher_lessons#marks"
     get  "demo/clock",              to: "demo#clock"
     post "demo/advance",            to: "demo#advance"
     post "demo/reset",              to: "demo#reset"

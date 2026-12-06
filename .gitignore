@@ -1,29 +1,13 @@
-
-# Environment variables
+backend/log/*
+backend/tmp/*
+backend/storage/*
+backend/config/master.key
+backend/config/*.key
+backend/.env*
+backend/.bundle
+backend/vendor/bundle
 .env
 .env.*
-!.env.example
-
-# Rails secrets
-**/config/master.key
-**/config/credentials/*.key
-
-# Logs and temporary files
-**/log/*
-**/tmp/*
-**/storage/*
-
-# Dependencies
-**/vendor/bundle
-**/node_modules
-
-# Build files
-**/public/assets
-**/public/packs
-**/coverage
-
-# Editor and OS 
+node_modules/
+frontend/dist/
 .DS_Store
-Thumbs.db
-.idea/
-.vscode/
