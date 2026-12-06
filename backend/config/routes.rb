@@ -1,6 +1,11 @@
 Rails.application.routes.draw do
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
   namespace :api do
+    get  "teacher/lessons",         to: "teacher_lessons#index"
+    get  "teacher/lessons/:id/qr",  to: "teacher_lessons#qr"
+    get  "demo/clock",              to: "demo#clock"
+    post "demo/advance",            to: "demo#advance"
+    post "demo/reset",              to: "demo#reset"
     post   "session", to: "sessions#create"
     delete "session", to: "sessions#destroy"
     resource :device, only: :create
