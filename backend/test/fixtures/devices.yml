@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  student: one
+  public_key: "test_public_key_1"
+  status: active
+  bound_at: 2026-12-05 21:15:47
+
+two:
+  student: two
+  public_key: "test_public_key_2"
+  status: active
+  bound_at: 2026-12-05 21:15:47

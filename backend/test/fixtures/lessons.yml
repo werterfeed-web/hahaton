@@ -1,0 +1,17 @@
+one:
+  room: one
+  group: one
+  teacher: one
+  subject: Основы программирования
+  starts_at: 2026-12-05 09:00:00
+  ends_at: 2026-12-05 11:00:00
+  secret: "test_lesson_secret_1"
+
+two:
+  room: two
+  group: two
+  teacher: two
+  subject: Базы данных
+  starts_at: 2026-12-05 12:00:00
+  ends_at: 2026-12-05 14:00:00
+  secret: "test_lesson_secret_2"

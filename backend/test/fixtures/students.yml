@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  code: S001
+  full_name: Иванов Иван Иванович
+  group: one
+  binding_code_digest: 
+  binding_code_expires_at: 
+
+two:
+  code: S002
+  full_name: Петров Пётр Петрович
+  group: two
+  binding_code_digest: 
+  binding_code_expires_at:

@@ -1,0 +1,7 @@
+one:
+  name: "101"
+  allowed_networks: []
+
+two:
+  name: "102"
+  allowed_networks: []

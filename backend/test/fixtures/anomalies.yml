@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  kind: test_anomaly
+  lesson: one
+  student: one
+  details: {}
+
+two:
+  kind: test_anomaly
+  lesson: two
+  student: two
+  details: {}

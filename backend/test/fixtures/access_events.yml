@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  student: one
+  happened_at: 2026-12-05 21:12:55
+  direction: in
+
+two:
+  student: two
+  happened_at: 2026-12-05 21:12:55
+  direction: in

@@ -1,0 +1,29 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Rails secrets
+**/config/master.key
+**/config/credentials/*.key
+
+# Logs and temporary files
+**/log/*
+**/tmp/*
+**/storage/*
+
+# Dependencies
+**/vendor/bundle
+**/node_modules
+
+# Build files
+**/public/assets
+**/public/packs
+**/coverage
+
+# Editor and OS 
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
