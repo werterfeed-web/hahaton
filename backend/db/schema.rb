@@ -11,8 +11,6 @@
 # It's strongly recommended that you check this file into your version control system.
 
 ActiveRecord::Schema[8.1].define(version: 2026_12_06_060335) do
-  # These are extensions that must be enabled in order to support this database
-  enable_extension "pg_catalog.plpgsql"
 
   create_table "access_events", force: :cascade do |t|
     t.bigint "student_id", null: false
@@ -29,7 +27,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_06_060335) do
     t.bigint "lesson_id", null: false
     t.bigint "student_id"
     t.bigint "mark_id"
-    t.jsonb "details", default: {}, null: false
+    t.json "details", default: {}, null: false
     t.datetime "created_at", null: false
     t.index ["lesson_id"], name: "index_anomalies_on_lesson_id"
     t.index ["mark_id"], name: "index_anomalies_on_mark_id"
@@ -52,7 +50,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_06_060335) do
     t.integer "qr_window"
     t.index ["device_id"], name: "index_attendance_marks_on_device_id"
     t.index ["lesson_id", "qr_window"], name: "index_attendance_marks_on_lesson_id_and_qr_window"
-    t.index ["lesson_id", "student_id", "checkpoint"], name: "index_accepted_marks_unique_per_checkpoint", unique: true, where: "((result)::text = 'accepted'::text)"
+    t.index ["lesson_id", "student_id", "checkpoint"], name: "index_accepted_marks_unique_per_checkpoint", unique: true, where: "result = 'accepted'"
     t.index ["lesson_id"], name: "index_attendance_marks_on_lesson_id"
     t.index ["marked_by_teacher_id"], name: "index_attendance_marks_on_marked_by_teacher_id"
     t.index ["student_id"], name: "index_attendance_marks_on_student_id"
@@ -84,7 +82,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_06_060335) do
     t.datetime "updated_at", null: false
     t.index ["public_key"], name: "index_devices_on_public_key", unique: true
     t.index ["student_id"], name: "index_devices_on_student_id"
-    t.index ["student_id"], name: "index_devices_one_active_browser_per_student", unique: true, where: "((status)::text = 'active'::text)"
+    t.index ["student_id"], name: "index_devices_one_active_browser_per_student", unique: true, where: "status = 'active'"
   end
 
   create_table "groups", force: :cascade do |t|
@@ -113,7 +111,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_06_060335) do
 
   create_table "rooms", force: :cascade do |t|
     t.string "name", null: false
-    t.jsonb "allowed_networks", default: [], null: false
+    t.json "allowed_networks", default: [], null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["name"], name: "index_rooms_on_name", unique: true
